@@ -1,5 +1,6 @@
 \# 🎬 IMDb Top 250 Movies — Power BI Dashboard
 
+<img width="596" height="338" alt="1" src="https://github.com/user-attachments/assets/ee1b4a44-f7eb-4043-a52d-967a6d4bf248" />
 
 
 !\[Company Logo](https://github.com/monzer606/IMDb-Top--250-Movies-Analysis/blob/main/1.png)
